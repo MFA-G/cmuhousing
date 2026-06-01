@@ -22,14 +22,14 @@ export default function BuildingFilter() {
     return (
         <div className="pb-10">
             {isOpen && (
-                <div className="flex-1 flex flex-col overflow-hidden bg-brand-menugray border border-black/10 rounded-xl w-[385px] h-[83vh]">
+                <div className="flex flex-col bg-brand-menugray border border-black/10 rounded-xl w-[385px]">
                     <div className="flex items-center justify-between w-full flex-shrink-0 pt-[31px] pb-[24px] px-5">
                         <h2 className="font-semibold text-[24px] leading-none">Filter by...</h2>
                         <div className="cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
                             <img src="/hide-sidebar-v2.svg" alt="hide sidebar" className="w-[22.4px] h-[22.4px]" />
                         </div>
                     </div>
-                    <div className="flex-1 overflow-y-auto px-[24px] pb-[24px]">
+                    <div className="px-[24px] pb-[24px]">
                         <div className="flex flex-col gap-[38px] items-center sm:items-start">
                             <div className="flex flex-col w-full gap-[18px]">
                                 <FilterHeader name="Distance from" desc="" icon="/distance.svg" />
@@ -82,7 +82,7 @@ export default function BuildingFilter() {
                 </div>
             )}
             {!isOpen && (
-                <div className="flex-1 flex flex-col gap-[20px] overflow-hidden bg-brand-menugray border border-black/10 rounded-xl w-[75px] h-[83vh] py-6 items-center">
+                <div className="flex flex-col gap-[20px] bg-brand-menugray border border-black/10 rounded-xl w-[75px] py-6 items-center">
                     <div className="cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
                         <img src="/hide-sidebar-v2.svg" alt="hide sidebar" className="w-[22.4px] h-[22.4px]" />
                     </div>
